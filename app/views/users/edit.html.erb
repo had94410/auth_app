@@ -1,0 +1,12 @@
+<h1>ユーザー編集</h1>
+
+<%= form_with model: @user, data: { turbo: false } do |f| %>
+  <div>
+    <%= f.label :email %><br>
+    <%= f.email_field :email %>
+  </div>
+
+  <div>
+    <%= f.submit "更新" %>
+  </div>
+<% end %>
